@@ -94,19 +94,13 @@ Outside of game development, you might find me playing drums 🥁, taking care o
 
 ---
 
-<!--
-**zazaraisovna/zazaraisovna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Let's connect! ✨
 
-Here are some ideas to get you started:
+I'm always happy to meet fellow developers, exchange ideas and explore creative collaborations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 [Portfolio](https://zazaraisovna.ru)
+💼 [LinkedIn](https://www.linkedin.com/in/azaliya-khamitova/)
+🎮 [itch.io](https://zaza.itch.io/)
+📸 [Instagram](https://www.instagram.com/zazaraisovna/)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zazaraisovna&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+**Thanks for stopping by! 💜**
