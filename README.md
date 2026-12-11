@@ -1,18 +1,29 @@
 ## Hi there 👋
 
-I work at an indie-studio [Khamitovs Team](https://github.com/KhamitovsTeam). 
+I'm Azaliya, an independent game developer working across programming, game design and visual art.
 
-I’ve been creating games for several years, mostly using **FNA Framework** and **Unity (C#)**. 
+I create games with Unity (C#) and FNA Framework, combining technical problem-solving with a passion for storytelling, gameplay mechanics and distinctive visual worlds.
 
-Currently working on [CHIP: Rescuer of Kittens](https://store.steampowered.com/app/1029830/CHIP_Rescuer_of_Kittens/) - a retro metroidvania about saving kittens 🐱
+## 🎮 Game Development
 
-Also building a custom engine - **KTEngine**.
+My work includes:
+* Game programming with C# (Unity, FNA)
+* Gameplay systems and mechanics
+* Game design and narrative design
+* Level design
+* Pixel art and UI
+* Prototyping, playtesting and polishing
 
-## 💼 Portfolio
+### 🕹️ Selected Projects
 
-Check out my games here: https://zazaraisovna.ru/games
+[CHIP: Rescuer of Kittens](https://store.steampowered.com/app/1029830/CHIP_Rescuer_of_Kittens/) — a retro metroidvania about rescuing kittens.
+
+[Heart of Ural](https://store.steampowered.com/app/4515240/Heart_of_Ural/) — a narrative adventure inspired by Bashkir mythology.
+
+**KTEngine** — a custom game engine project.
 
 ## 🎙 Talks & Podcasts
+
 - 📚 *Lecture (RU):* [**Physics in games**](https://youtu.be/voR7CY-YoSs)
 - 📚 *Lecture (RU):* [**Game Mechanics**](https://youtu.be/EQKcC4enB7A)
 - 📚 *Lecture (RU):* [**Graph database**](https://www.youtube.com/watch?v=pVIXAJE4v3g)
@@ -20,10 +31,16 @@ Check out my games here: https://zazaraisovna.ru/games
 - 🎧 *Gamedev Podcast Host:* [**Khamitovs Cast**](https://podcast.khamitovs.team/) (ru)
 - 🎧 *Guest:* [**KDI Cast**](https://youtu.be/hBHWjgHkn0w) (ru)
 
-## ✨ Fun facts
+## ✨ A Bit More About Me
 
-I love narrative design, pixel art, and a bit of magic in games.  
-Outside of dev, you’ll find me playing drums 🥁 or cycling through forests 🚲
+I love narrative design, pixel art and exploring how games create memorable experiences.
+Outside of game development, you might find me playing drums 🥁, taking care of plants 🌱, spending time with my cats 🐈  or cycling through forests 🚲
+
+## 🔗 Links
+
+[Game Portfolio](zazaraisovna.ru/games)
+
+[Personal Website](zazaraisovna.ru)
 
 ---
 
@@ -32,19 +49,29 @@ Outside of dev, you’ll find me playing drums 🥁 or cycling through forests �
 
 ## Привет! 👋
 
-Я Азалия, инди-разработчица игр и участница команды [Khamitovs Team](https://github.com/KhamitovsTeam).
+Я Азалия, независимая разработчица игр. Занимаюсь программированием, геймдизайном и визуальной частью игр.
 
-Уже несколько лет делаю игры - в основном на FNA и Unity (C#).  
+Создаю игры на Unity (C#) и FNA Framework. Люблю разбираться в технических задачах, придумывать игровые механики, работать с нарративом и создавать необычные игровые миры.
 
-Сейчас работаю над [CHIP: Rescuer of Kittens](https://store.steampowered.com/app/1029830/CHIP_Rescuer_of_Kittens/) - метроидвания про спасение котиков 🐱.  
+## 🎮 Разработка игр
 
-А ещё разрабатываю собственный движок - **KTEngine**.
+Мой опыт включает:
+* Разработку игр на C# (Unity, FNA)
+* Создание игровых систем и механик
+* Геймдизайн и нарративный дизайн
+* Дизайн уровней
+* Пиксель-арт и интерфейсы
+* Прототипирование, плейтесты и полировку игр
 
-### 🎨 Портфолио
+### 🕹️ Избранные проекты
 
-Ссылка на игры: [zazaraisovna.ru/games](https://zazaraisovna.ru/games)
+[CHIP: Спасатель Котят](https://store.steampowered.com/app/1029830/CHIP_Rescuer_of_Kittens/) — ретро-метроидвания о спасении котиков.
 
-### 🎙 Доклады и подкасты
+[Сердце Урала](https://store.steampowered.com/app/4515240/Heart_of_Ural/) — нарративное приключение, вдохновлённое башкирской мифологией.
+
+**KTEngine** — проект собственного игрового движка.
+
+## 🎙 Доклады и подкасты
 
 - 📚 *Доклад:* [**Физика в играх**](https://youtu.be/voR7CY-YoSs)
 - 📚 *Доклад:* [**Игровые механики**](https://youtu.be/EQKcC4enB7A)
@@ -53,9 +80,15 @@ Outside of dev, you’ll find me playing drums 🥁 or cycling through forests �
 - 🎧 *Ведущая подкаста:* [**Khamitovs Cast**](https://podcast.khamitovs.team/)
 - 🎧 *Гостья в KDI Cast:* [**KDI Cast**](https://youtu.be/hBHWjgHkn0w)
 
-### ✨ Фанфакты
-Обожаю нарративный дизайн, пиксель-арт и немного магии в играх.
-Вне разработки меня можно найти за барабанами 🥁 или на велосипеде в лесу 🚲
+## ✨ Немного обо мне
+Люблю нарративный дизайн, пиксель-арт и исследовать, как игры создают запоминающиеся впечатления.
+Вне разработки играю на барабанах 🥁, ухаживаю за растениями 🌱, провожу время с котами 🐈 или на велосипеде в лесу 🚲.
+
+## 🔗 Ссылки
+
+[Портфолио игр](https://zazaraisovna.ru/games)
+
+[Личный сайт](https://zazaraisovna.ru)
 
 </details>
 
